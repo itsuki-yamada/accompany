@@ -27,6 +27,8 @@
 
 （multi-context 構成にする場合はルートに `GLOSSARY-MAP.md` を置き、コンテキストごとに `GLOSSARY.md` と `docs/adr/` を分ける。）
 
+ADR を新規作成するときは、スキル既定の連番ではなく、対応する Issue の番号を使う（`docs/adr/<issue番号>-<slug>.md`）。書式は既存の ADR に合わせる。
+
 ## Use the glossary's vocabulary
 
 出力でドメイン概念を名付けるとき（Issue タイトル、リファクタリング案、仮説、テスト名など）は、`GLOSSARY.md` に定義された用語を使い、避けるべき同義語へ揺らさない。
