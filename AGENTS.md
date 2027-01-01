@@ -19,3 +19,17 @@
 ## ルールの変更
 
 - エージェントは独自判断で開発ルール（このファイルと `docs/` 配下の文書）を変更しない。改善が必要と考えた場合は変更案を提示する。
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues（`itsuki-yamada/accompany`、`gh` CLI）で管理する。ストーリーの運用は `docs/story-management.md` も参照。詳細は `docs/agents/issue-tracker.md`。
+
+### Triage labels
+
+5 つの標準 triage ロール（`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`）を同名のラベルで使用する。詳細は `docs/agents/triage-labels.md`。
+
+### Domain docs
+
+single-context（ルートの `GLOSSARY.md` と `docs/adr/`）。詳細は `docs/agents/domain.md`。
